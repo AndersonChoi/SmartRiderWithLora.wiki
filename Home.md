@@ -18,4 +18,7 @@
 * 2016년 6월 ~ 10월
 
 ### 개발요소
-
+* LoRa gateway 사용
+* Bluemix 사용
+* LoRa waspmote 사용
+* android project 사용
