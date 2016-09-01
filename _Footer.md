@@ -1,1 +1,1 @@
-감사합니다.
+#  We will find a way. we always have
