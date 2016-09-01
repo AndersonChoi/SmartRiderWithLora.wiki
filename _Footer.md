@@ -1,1 +1,1 @@
-#  We will find a way. we always have
+We will find a way. we always have
