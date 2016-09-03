@@ -1,5 +1,8 @@
 ###Welcome to the SmartRiderWithLora wiki!
 
+### Architecture
+![architecture](https://github.com/AndersonChoi/SmartRiderWithLora/blob/master/Architecture/architecture%20screenshot.png)
+
 ###Pages
 * 담당자 : 금정산라이더스
 
