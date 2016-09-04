@@ -1,6 +1,6 @@
 ### SR 센서 네트워크
 
-* 시스템 구조도
+* 센서 네트워크 구조도
 
 
 * End Device - Gateway : LoRaWAN(IoT 플랫폼에 최적화 된 LPWAN 중 하나)
