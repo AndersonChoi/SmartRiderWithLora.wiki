@@ -1,4 +1,21 @@
 ###SR DB Interface - DB구조
-* TABLE 
+---
+1. Members Collection
+  * id　　　　　　　　　　　　　　회원의 id
+  * password　　　　　　　　　　회원의 password
+  * sns　　　　　　　　　　　　　회원의 상태말
+  * start_latitude　　　　　　　　　geofence의 시작점(왼쪽 위), 끝점(오른쪽 밑)
+  * start_longitude
+  * end_latitude
+  * end_longitude
+  * end_device_id　　　　　　　　　회원에 엮인 end_device의 id
+  * tracking_count　　　　　　　　end_device의 tracking을 위한 count
+  * tracking_flag　　　　　　　　　현재 tracking여부
 
-* 원영
+2. End_devices Collection
+  * end_device_id　　　　　　　　　end_device에 부여된 id
+  * latitude　　　　　　　　　　　　gps 센서값
+  * longitude
+  * accelaration　　　　　　　　　　가속도 센서값
+  * tracking_count 　　　　　　　　 현재 end_device의 tracking_count
+  * ts　　　　　　　　　　　　　　　timestamp
