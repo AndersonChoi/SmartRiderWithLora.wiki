@@ -8,8 +8,8 @@
 * /api/members [DELETE]　　　　　　　　　　　　　　D
 
 2. Geofence
-* /api/geofences [POST]　　　　　　　　　　　　　　C
-* /api/geofences/:end_device_id [GET]　　　　　　R
+* /api/geofences [POST]　　　　　　　　　　　　　　　C
+* /api/geofences/:end_device_id [GET]　　　　　　　　　R
 
 End_device
 현재 그냥 더미입력만으로 사용중
