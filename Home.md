@@ -11,7 +11,7 @@
 * 담당자 : 김창현
 
 > * [SR DB Interface](https://github.com/AndersonChoi/SmartRiderWithLora/wiki/SR-DB-Interface)
-> * [SR DB Interface DB](https://github.com/AndersonChoi/SmartRiderWithLora/wiki/SR-DB-Interface---DB%EA%B5%AC%EC%A1%B0)
+> * [SR DB Interface DB구조](https://github.com/AndersonChoi/SmartRiderWithLora/wiki/SR-DB-Interface---DB%EA%B5%AC%EC%A1%B0)
 
 * 담당자 : 박정빈
 
