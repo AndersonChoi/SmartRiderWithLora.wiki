@@ -15,7 +15,7 @@
 
 * 담당자 : 박정빈
 
-> * [SR-센서-네트워크](https://github.com/AndersonChoi/SmartRiderWithLora/wiki/SR-센서-네트워크)
+> * [SR 센서 네트워크](https://github.com/AndersonChoi/SmartRiderWithLora/wiki/SR-%EC%84%BC%EC%84%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC)
 
 * 담당자 : 최원영
 
