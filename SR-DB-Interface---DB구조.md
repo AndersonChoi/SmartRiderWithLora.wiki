@@ -18,4 +18,4 @@
   * longitude
   * accelaration　　　　　　　　　　가속도 센서값
   * tracking_count 　　　　　　　　 현재 end_device의 tracking_count
-  * ts　　　　　　　　　　　　　　　timestamp
+  * time_stamp　　　　　　　　　　　　　　　timestamp
