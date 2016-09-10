@@ -9,4 +9,5 @@
   * /api/members [DELETE]　　　　　　　　　　　　　　Delete
 
 2. End_device
-  * 현재 그냥 더미입력만으로 사용중
+  * /api/end_devices [POST]　　　　　　　　　　　　　　Create
+  * /api/end_devices [GET]　　　　　　　　　　　　　　Read(Get all end_devices)
