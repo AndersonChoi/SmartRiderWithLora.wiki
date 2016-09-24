@@ -1,7 +1,7 @@
 ### SR DB Interface
 #RESTful API
 1. Member
-  * /api/members [POST]　　　　　　　　　　　　　　　Create
+  * /api/members [POST]　　　　　　　　　　　　　　　Create("id,password",sns)
   * /api/members [GET]　　　　　　　　　　　　　　　　Read(Get all members)
   * /api/members/:member_id [GET]　　　　　　　　　　Read(Get single member)
   * /api/members/:member_id/update [POST]　　　　　　Update(sns,end_device_id)
