@@ -6,7 +6,7 @@
   * /api/members/:member_id [GET]　　　　　　　　　　Read(Get single member)
   * /api/members/:member_id/update [POST]　　　　　　Update(sns,end_device_id)
   * /api/members/:member_id/geofence [POST]　　　　　Update(start_latitude,start_longitude,end_latitude,end_longitude)
-  * /api/members/:member_id [DELETE]　　　　　　　　　　　Delete
+  * /api/members/:member_id [DELETE]　　　　　　　　Delete
 
 2. End_device
   * /api/end_devices [POST]　　　　　　　　　　　　　　Create
