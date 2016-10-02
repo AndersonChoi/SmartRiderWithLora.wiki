@@ -12,4 +12,4 @@
   * /api/end_devices [POST]　　　　　　　　　　　　　　Create
   * /api/end_devices [GET]　　　　　　　　　　　　　　Read(Get all end_devices)
   * /api/end_devices/:end_device_id [GET]　　　　　　　Read(Get selected end_devices)
-  * /api/end_devices/:time_stamp　　　　　　　　　　Delete(Before time_stamp)
+  * /api/end_devices/:time_stamp　　　　　　　　　　　Delete(Before time_stamp)
