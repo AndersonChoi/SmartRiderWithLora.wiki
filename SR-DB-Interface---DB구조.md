@@ -10,6 +10,7 @@
   * end_device_id　　　　　　　　　회원에 엮인 end_device의 id
   * tracking_count　　　　　　　　end_device의 tracking을 위한 count
   * tracking_flag　　　　　　　　　현재 tracking여부
+  * token　　　　　　　　　　　　firebase notification을 위한 token
 
 2. End_devices Collection
   * end_device_id　　　　　　　　　end_device에 부여된 id
